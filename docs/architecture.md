@@ -11,7 +11,7 @@ Spring Boot を用いた図書館管理システムの REST API。
 |---|---|
 | 言語 | Java 25 |
 | フレームワーク | Spring Boot 4.2.0 |
-| ビルドツール | Gradle 9.8.2 |
+| ビルドツール | Gradle 9.9.3 |
 | ORM | MyBatis 4.1.0 |
 | DB マイグレーション | Flyway |
 | API 仕様 | springdoc-openapi 3.2.0(Swagger UI 自動生成) |
