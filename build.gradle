@@ -5,7 +5,7 @@ plugins {
 	id 'jacoco'
 	id 'checkstyle'
 	id 'pmd'
-	id 'com.github.spotbugs' version '6.5.13'
+	id 'com.github.spotbugs' version '6.5.15'
 }
 
 group = 'org.sample'
@@ -59,7 +59,7 @@ checkstyle {
 }
 
 pmd {
-	toolVersion = '7.29.0'
+	toolVersion = '7.30.0'
 	ruleSetFiles = files('config/pmd/ruleset.xml')
 	ruleSets = []
 	ignoreFailures = true
