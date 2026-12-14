@@ -52,7 +52,7 @@ tasks.named('jacocoTestReport') {
 }
 
 checkstyle {
-	toolVersion = '13.11.0'
+	toolVersion = '14.5.0'
 	configFile = file('config/checkstyle/checkstyle.xml')
 	// 警告のみ運用: 違反があってもビルドは失敗させない
 	ignoreFailures = true
