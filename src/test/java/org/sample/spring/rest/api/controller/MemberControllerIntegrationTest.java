@@ -225,10 +225,6 @@ class MemberControllerIntegrationTest {
 		body.put("name", name);
 		body.put("email", email);
 		body.put("phone", phone);
-		try {
-			return new com.fasterxml.jackson.databind.ObjectMapper().writeValueAsString(body);
-		} catch (com.fasterxml.jackson.core.JsonProcessingException e) {
-			throw new IllegalStateException(e);
-		}
+		return new tools.jackson.databind.ObjectMapper().writeValueAsString(body);
 	}
 }
